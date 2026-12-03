@@ -1,16 +1,47 @@
-## Hi there 👋
 
-<!--
-**hiranshdepura/HiranshDepura** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hiransh Depura
 
-Here are some ideas to get you started:
+I'm Hiransh Depura, an International Business graduate from the University of Leeds, United Kingdom, with an interest in entrepreneurship, global trade, business strategy and the opportunities shaping the world economy.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring how businesses are built, how markets work and how ideas turn into real opportunities. I'm particularly interested in manufacturing, international market expansion, emerging technologies and the role of young entrepreneurs in shaping the future.
+
+I believe there is a lot to learn from understanding how the world works, asking better questions and being willing to act on good ideas.
+
+## What I'm Currently Working On
+
+- **The Young Capitalist:** Building an independent platform that makes business, entrepreneurship, investing and personal finance more accessible to young people.
+- **International Business:** Exploring global markets, trade opportunities, manufacturing and ways for businesses to expand internationally.
+- **Personal Learning:** Developing my understanding of India's governance, public policy, history and international affairs.
+
+## Ventures & Writing
+
+### The Young Capitalist
+
+An independent business and financial literacy platform for young people.
+
+Website: https://theyoungcapitalist.com
+
+### Writing & Research
+
+I write about business, global affairs, technology, entrepreneurship and the people and ideas shaping the modern economy.
+
+## Background
+
+- **Education:** BSc International Business, University of Leeds, United Kingdom.
+- **Academic Interest:** International business strategy, globalisation, market entry and entrepreneurship.
+- **Location:** India.
+
+## Find Me Online
+
+- **Website:** https://theyoungcapitalist.com
+- **LinkedIn:** www.linkedin.com/in/hiranshdepura
+- **X (Twitter):** https://x.com/yngcapitalist_
+- **Instagram:** https://www.instagram.com/the_youngcapitalist/
+- **Threads:** https://www.threads.com/@the_youngcapitalist
+- **Substack:** https://substack.com/@theyoungcapitalist1
+- **Bluesky:** https://bsky.app/profile/theyoungcapitalist.bsky.social
+- **GitHub:** https://github.com/hiranshdepura
+
+---
+
+Curiosity is free. Acting on it is where the money is.
