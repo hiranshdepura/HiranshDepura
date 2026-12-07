@@ -35,7 +35,7 @@ I write about business, global affairs, technology, entrepreneurship and the peo
 
 - **Website:** https://theyoungcapitalist.com
 - **LinkedIn:** www.linkedin.com/in/hiranshdepura
-- **X (Twitter):** https://x.com/yngcapitalist_/
+- **X (Twitter):** https://x.com/hiransh_tyc
 - **Instagram:** https://www.instagram.com/the_youngcapitalist/
 - **Threads:** https://www.threads.com/@the_youngcapitalist
 - **Substack:** https://substack.com/@theyoungcapitalist1
